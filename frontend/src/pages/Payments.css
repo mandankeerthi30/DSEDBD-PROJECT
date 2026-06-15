@@ -1,0 +1,29 @@
+.payments-container{
+  min-height:100vh;
+  background:#fff0f8;
+  padding:40px;
+  text-align:center;
+}
+
+.payments-container h1{
+  color:#ff2fa0;
+  margin-bottom:40px;
+}
+
+.payment-grid{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.payment-card{
+  width:250px;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+  font-size:24px;
+  font-weight:bold;
+  color:#ff2fa0;
+}

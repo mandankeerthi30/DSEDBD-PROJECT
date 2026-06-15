@@ -1,0 +1,11 @@
+spring.application.name=subscription-system
+
+server.port=9093
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/Project
+spring.datasource.username=postgres
+spring.datasource.password=Keerthi30
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect

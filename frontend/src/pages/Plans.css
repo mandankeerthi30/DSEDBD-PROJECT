@@ -1,0 +1,41 @@
+.plans-page{
+  min-height:100vh;
+  background:#ffe4f4;
+  padding:40px;
+  text-align:center;
+}
+
+.plans-page h1{
+  color:#ff2fa0;
+  margin-bottom:40px;
+}
+
+.plans-grid{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.plan-box{
+  background:white;
+  width:250px;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.plan-box h2{
+  color:#ff2fa0;
+}
+
+.plan-box button{
+  margin-top:20px;
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  background:#ff2fa0;
+  color:white;
+  cursor:pointer;
+}
